@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Ollama models (too large)
+*.bin
+*.gguf
+
+# Error logs
+error.txt
+
+# VS Code
+.vscode/
